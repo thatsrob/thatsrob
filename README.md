@@ -27,8 +27,7 @@ Fun fact: I spend more time naming variables than writing them
 
 ### 📈 my github stats
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=thatsrob&show_icons=true&theme=tokyonight&hide_border=true)
-
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=thatsrob&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/anuraghazra/github-readme-stats)
 ---
 
-*always building, always breaking things, always learning* ✨
+* building, breaking, learning* ✨
