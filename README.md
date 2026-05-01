@@ -30,4 +30,4 @@ Fun fact: I spend more time naming variables than writing them
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=thatsrob&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/anuraghazra/github-readme-stats)
 ---
 
-* building, breaking, learning* ✨
+*building, breaking, learning* ✨
